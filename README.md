@@ -8,7 +8,6 @@
 
 ### ✨ whoami
 
-<img src="https://media1.tenor.com/m/OxnaoTUs2NEAAAAC/hsr-aha.gif" width="100%" alt="Aha — Honkai Star Rail" />
 
 </div>
 
