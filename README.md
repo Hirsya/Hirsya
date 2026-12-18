@@ -24,9 +24,6 @@ public class Hirsya {
 
 <div align="center">
 
-<img src="https://tenor.com/view/aha-nihilux-hsr-honkai-star-rail-peekaboo-gif-14678112832033916087.gif" width="100%" alt="Aha — Honkai Star Rail" />
-
-
 <img src="divider.svg" width="100%" />
 
 ### 🛠️ stack
